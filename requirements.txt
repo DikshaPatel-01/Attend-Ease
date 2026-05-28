@@ -1,0 +1,20 @@
+# Utilities
+
+numpy # for numpy array as they are faster than python list
+pandas # for the tabular work like DataFrame
+
+# Face Recognition
+scikit-learn # for SVM
+dlib-bin # dlib used for image recog specially for faces -> we use dlib-bin here because the pc installs source C++ code and then complies it with help of internal tools into final package  but this lengthy process due to these bin has precompiled packages-> wheels(whl) that are easy
+#dlib-20.0.99-cp314-cp314-win_amd64.whl # if dlib-bin doesn't work then use this
+git+https://github.com/ageitgey/face_recognition_models # the face embeddings(vectors) 
+setuptools # to install non -python requirements
+
+# Database
+Supabase # provide Database storage for free
+bcrypt # hash the passwords
+
+segno # generate qr code
+pillow # helps in preprocessing of images (most useful image related lib)
+
+streamlit # frontend design 
